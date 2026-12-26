@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "petowner",
+  "version": "${version}",
+  "name": "PetOwner",
+  "description": "MobOwner nametags, PetFinder alerts and a local player profile history.",
+  "license": "MIT",
+  "authors": [
+    "keplerqq"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.petowner.PetOwnerClient"]
+  },
+  "mixins": [
+    { "config": "petowner.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
