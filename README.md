@@ -1,3 +1,5 @@
+![preview](pet.jpg)
+
 # PetOwner · Fabric 1.21.11
 
 A client-side mod for Minecraft Java 1.21.11. Put the PetOwner JAR and Fabric API into the `mods` folder of your Fabric instance. Java 21 is enough to play.
